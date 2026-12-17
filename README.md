@@ -1,13 +1,7 @@
-# demo1
+# Placeholder
 
-This repository is a clean baseline for future development. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Content will be added here as the project takes shape.
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
 
-## Structure
+Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
 
-- `index.html` - landing page
-- `css/` - stylesheets (`styles.css`)
-- `js/` - JavaScript (`main.js` is the entry point)
-- `assets/` - static resources such as images (kept with `.gitkeep`)
-- `tests/` - test suite
-
-To view the page, serve the repo root over HTTP, e.g. `python -m http.server`, and open http://localhost:8000/.
+Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae. Nulla facilisi morbi tempus iaculis urna id volutpat lacus.
