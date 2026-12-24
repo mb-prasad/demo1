@@ -1,0 +1,10 @@
+body {
+  font-family: sans-serif;
+  margin: 2rem;
+}
+
+#palindrome-sequence {
+  font-family: monospace;
+  font-size: 1.5rem;
+  letter-spacing: 0.25rem;
+}
